@@ -6,7 +6,7 @@ export const APIHandle = async (
   error?: string,
 ) => {
   try {
-    const res = await fetch(`${process.env.BACKEND_BASE_URL}${route}`, {
+    const res = await fetch(`${process.env.NEXT_PUBLIC_BACKEND_BASE_URL}${route}`, {
       method,
       headers: { "Content-Type": "application/json", ...headers},
       body

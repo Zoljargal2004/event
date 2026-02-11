@@ -1,16 +1,16 @@
-"use client"
+"use client";
 
 import { EditEvent } from "@/components/events/edit-event";
+import { EventProvider } from "@/hooks/edit-event-provider";
 
 export default function CreateTable() {
   return (
     <div>
       <div className="flex flex-col">
         <div>
-          <h1>
-            Create New Event
-          </h1>
-          <EditEvent/>
+          <EventProvider>
+            <EditEvent />
+          </EventProvider>
         </div>
       </div>
     </div>
